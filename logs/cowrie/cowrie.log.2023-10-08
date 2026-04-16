@@ -1,0 +1,43 @@
+2023-10-08T21:52:40.639460Z [-] Python Version 3.10.12 (main, Jun 11 2023, 05:26:28) [GCC 11.4.0]
+2023-10-08T21:52:40.639506Z [-] Twisted Version 23.8.0
+2023-10-08T21:52:40.639523Z [-] Cowrie Version 2.5.0
+2023-10-08T21:52:40.642583Z [-] Loaded output engine: jsonlog
+2023-10-08T21:52:40.643956Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 23.8.0 (/home/cowrie/cowrie/cowrie-env/bin/python 3.10.12) starting up.
+2023-10-08T21:52:40.644099Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2023-10-08T21:52:40.650001Z [-] CowrieSSHFactory starting on 2222
+2023-10-08T21:52:40.650657Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fc9b57aa5f0>
+2023-10-08T21:52:40.651208Z [-] Generating new RSA keypair...
+2023-10-08T21:52:40.876228Z [-] Generating new ECDSA keypair...
+2023-10-08T21:52:40.878206Z [-] Generating new ed25519 keypair...
+2023-10-08T21:52:40.890645Z [-] Ready to accept SSH connections
+2023-10-08T21:52:40.891323Z [-] HoneyPotTelnetFactory starting on 2223
+2023-10-08T21:52:40.891460Z [cowrie.telnet.factory.HoneyPotTelnetFactory#info] Starting factory <cowrie.telnet.factory.HoneyPotTelnetFactory object at 0x7fc9b57aa290>
+2023-10-08T21:52:40.891659Z [-] Ready to accept Telnet connections
+2023-10-08T22:05:51.295942Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 75.209.57.103:57894 (172.31.40.191:2222) [session: fee1d0990062]
+2023-10-08T22:05:51.296949Z [HoneyPotSSHTransport,0,75.209.57.103] Remote SSH version: SSH-2.0-OpenSSH_9.3
+2023-10-08T22:05:51.372213Z [HoneyPotSSHTransport,0,75.209.57.103] SSH client hassh fingerprint: 78c05d999799066a2b4554ce7b1585a6
+2023-10-08T22:05:51.373808Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] kex alg=b'curve25519-sha256' key alg=b'ssh-ed25519'
+2023-10-08T22:05:51.374171Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] outgoing: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2023-10-08T22:05:51.374535Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] incoming: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2023-10-08T22:05:51.496160Z [cowrie.ssh.transport.HoneyPotSSHTransport#info] connection lost
+2023-10-08T22:05:51.496642Z [HoneyPotSSHTransport,0,75.209.57.103] Connection lost after 0 seconds
+2023-10-08T22:06:34.586691Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 75.209.57.103:57897 (172.31.40.191:2222) [session: df76c446a388]
+2023-10-08T22:06:34.587692Z [HoneyPotSSHTransport,1,75.209.57.103] Remote SSH version: SSH-2.0-OpenSSH_9.3
+2023-10-08T22:06:34.681835Z [HoneyPotSSHTransport,1,75.209.57.103] SSH client hassh fingerprint: 78c05d999799066a2b4554ce7b1585a6
+2023-10-08T22:06:34.683257Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] kex alg=b'curve25519-sha256' key alg=b'ssh-ed25519'
+2023-10-08T22:06:34.683550Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] outgoing: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2023-10-08T22:06:34.683826Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] incoming: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2023-10-08T22:06:34.835545Z [cowrie.ssh.transport.HoneyPotSSHTransport#info] connection lost
+2023-10-08T22:06:34.836043Z [HoneyPotSSHTransport,1,75.209.57.103] Connection lost after 0 seconds
+2023-10-08T22:26:58.985579Z [-] Python Version 3.10.12 (main, Jun 11 2023, 05:26:28) [GCC 11.4.0]
+2023-10-08T22:26:58.985645Z [-] Twisted Version 23.8.0
+2023-10-08T22:26:58.985664Z [-] Cowrie Version 2.5.0
+2023-10-08T22:26:58.991663Z [-] Loaded output engine: jsonlog
+2023-10-08T22:26:58.993063Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 23.8.0 (/home/cowrie/cowrie/cowrie-env/bin/python 3.10.12) starting up.
+2023-10-08T22:26:58.993228Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2023-10-08T22:26:58.998537Z [-] CowrieSSHFactory starting on 2222
+2023-10-08T22:26:58.999182Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f35d7f1dc90>
+2023-10-08T22:26:59.074408Z [-] Ready to accept SSH connections
+2023-10-08T22:26:59.075160Z [-] HoneyPotTelnetFactory starting on 2223
+2023-10-08T22:26:59.075338Z [cowrie.telnet.factory.HoneyPotTelnetFactory#info] Starting factory <cowrie.telnet.factory.HoneyPotTelnetFactory object at 0x7f35d7f1dd50>
+2023-10-08T22:26:59.076791Z [-] Ready to accept Telnet connections
